@@ -32,7 +32,7 @@ This boundary is intended to respect provider restrictions on comprehensive stat
 
 Copyright 2025-2026 Vansh Verma and Denny Hoang for the original dashboard design, screenshots, and project narrative, subject to the rights of the underlying data providers and other rights holders.
 
-The materials may be viewed and linked for recruiting and educational-reference purposes. No license is granted to redistribute the screenshots, extract the underlying data, imply NBA or Sports Reference endorsement, or use the material commercially. Contact the authors before reusing project-created content.
+The materials may be viewed and linked for application, portfolio and educational-reference purposes. No license is granted to redistribute the screenshots, extract the underlying data, imply NBA or Sports Reference endorsement, or use the material commercially. Contact the authors before reusing project-created content.
 
 ## Accuracy note
 
